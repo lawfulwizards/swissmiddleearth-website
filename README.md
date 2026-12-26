@@ -1,2 +1,2 @@
-# swissmiddlearth-website
+# swissmiddleearth-website
 Website for swissmiddleearth.com
